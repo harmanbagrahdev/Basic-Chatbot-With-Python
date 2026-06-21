@@ -1,0 +1,7 @@
+speechrecognition
+faster-whisper
+pyttsx3
+pyaudio
+requests
+edge-tts
+piper-tts
