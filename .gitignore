@@ -1,3 +1,5 @@
 venv/
 .env
 voices/
+temp.wav
+music_library.py

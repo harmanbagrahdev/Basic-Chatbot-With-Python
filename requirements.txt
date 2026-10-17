@@ -5,3 +5,4 @@ pyaudio
 requests
 edge-tts
 piper-tts
+pygame
